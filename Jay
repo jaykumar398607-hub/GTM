@@ -1,0 +1,446 @@
+// DEPLOY-READY NEXT.JS + TAILWIND PORTFOLIO
+//
+// PROJECT SETUP:
+// 1. Create a new Next.js project:
+//    npx create-next-app@latest ai-gtm-portfolio
+//
+// 2. Install dependencies:
+//    npm install framer-motion lucide-react
+//
+// 3. Replace app/page.tsx with this file
+//
+// 4. Add this to app/layout.tsx:
+//
+// export const metadata = {
+//   title: 'AI GTM Engineer Portfolio',
+//   description: 'AI Automation Engineer specializing in Clay workflows, n8n AI agents, and GTM systems.',
+// }
+//
+// 5. Run locally:
+//    npm run dev
+//
+// 6. Push to GitHub and deploy on Vercel.
+//
+// RECOMMENDED FILE STRUCTURE:
+//
+// app/
+// ├── layout.tsx
+// ├── page.tsx
+// ├── globals.css
+//
+// components/
+// ├── Navbar.tsx
+// ├── Hero.tsx
+// ├── Skills.tsx
+// ├── Projects.tsx
+// ├── Workflow.tsx
+// ├── Metrics.tsx
+// ├── Contact.tsx
+//
+// public/
+// ├── profile.png
+// ├── workflow.png
+// ├── og-image.png
+//
+// DEPLOYMENT:
+// - Push repository to GitHub
+// - Import into Vercel
+// - Deploy instantly
+//
+// SEO KEYWORDS:
+// GTM Engineer, AI Automation Engineer, Clay Expert,
+// n8n Automation, AI Agents, RevOps Automation
+
+'use client'
+
+import { motion } from 'framer-motion'
+
+export default function PortfolioWebsite() {
+  return (
+    <div className="min-h-screen bg-black text-white overflow-hidden">
+      <div className="fixed inset-0 bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.15),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(59,130,246,0.15),transparent_30%)] pointer-events-none" />
+
+      <header className="sticky top-0 z-50 backdrop-blur-xl border-b border-white/10 bg-black/40">
+        <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div>
+            <h1 className="text-xl font-bold tracking-wide bg-gradient-to-r from-cyan-400 to-violet-500 text-transparent bg-clip-text">
+              AI GTM Engineer
+            </h1>
+          </div>
+
+          <div className="hidden md:flex items-center gap-8 text-sm text-gray-300">
+            <a href="#about" className="hover:text-cyan-400 transition">About</a>
+            <a href="#skills" className="hover:text-cyan-400 transition">Skills</a>
+            <a href="#projects" className="hover:text-cyan-400 transition">Projects</a>
+            <a href="#workflows" className="hover:text-cyan-400 transition">Workflows</a>
+            <a href="#results" className="hover:text-cyan-400 transition">Results</a>
+            <a href="#contact" className="hover:text-cyan-400 transition">Contact</a>
+          </div>
+
+          <button className="px-5 py-2 rounded-full bg-gradient-to-r from-cyan-500 to-violet-600 hover:scale-105 transition shadow-[0_0_30px_rgba(59,130,246,0.5)]">
+            Book a Call
+          </button>
+        </nav>
+      </header>
+
+      <section className="relative pt-28 pb-24 px-6">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 border border-cyan-500/20 bg-cyan-500/10 px-4 py-2 rounded-full text-sm text-cyan-300 mb-6">
+              <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
+              AI Automation Engineer & GTM Systems Architect
+            </div>
+
+            <h1 className="text-5xl md:text-7xl font-black leading-tight mb-6">
+              Building <span className="bg-gradient-to-r from-cyan-400 to-violet-500 text-transparent bg-clip-text">AI-Powered</span> GTM Systems That Scale Revenue
+            </h1>
+
+            <p className="text-gray-400 text-lg leading-8 max-w-2xl mb-10">
+              I design automated lead generation engines using Clay, n8n, AI agents, and Claude Code to help startups scale outbound faster.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <button className="px-8 py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-violet-600 font-semibold hover:scale-105 transition shadow-[0_0_40px_rgba(99,102,241,0.5)]">
+                View Projects
+              </button>
+
+              <button className="px-8 py-4 rounded-2xl border border-white/10 bg-white/5 hover:bg-white/10 transition backdrop-blur-xl">
+                Book a Call
+              </button>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 to-violet-500/20 blur-3xl rounded-full" />
+
+            <div className="relative bg-white/5 border border-white/10 backdrop-blur-2xl rounded-3xl p-6 shadow-2xl">
+              <div className="flex items-center gap-2 mb-6">
+                <div className="h-3 w-3 rounded-full bg-red-400" />
+                <div className="h-3 w-3 rounded-full bg-yellow-400" />
+                <div className="h-3 w-3 rounded-full bg-green-400" />
+              </div>
+
+              <div className="font-mono text-sm space-y-3 text-cyan-300">
+                <p>&gt; Running enrichment workflow...</p>
+                <p>&gt; Apollo enrichment completed</p>
+                <p>&gt; AI personalization generated</p>
+                <p>&gt; Sending lead to Smartlead</p>
+                <p>&gt; Workflow completed successfully</p>
+              </div>
+
+              <div className="grid grid-cols-2 gap-4 mt-8">
+                <div className="bg-white/5 rounded-2xl p-4 border border-white/10">
+                  <p className="text-gray-400 text-sm">Leads Enriched</p>
+                  <h3 className="text-3xl font-bold mt-2">120K+</h3>
+                </div>
+
+                <div className="bg-white/5 rounded-2xl p-4 border border-white/10">
+                  <p className="text-gray-400 text-sm">Workflows Built</p>
+                  <h3 className="text-3xl font-bold mt-2">85+</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-14">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">About</p>
+            <h2 className="text-4xl md:text-5xl font-black mb-6">AI Automation & GTM Engineering</h2>
+            <p className="text-gray-400 text-lg leading-8 max-w-4xl">
+              I build scalable outbound systems, AI-powered enrichment pipelines, CRM automations, webhook workflows, and autonomous lead generation engines for modern SaaS startups and growth teams.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-5">
+            {[
+              'Clay',
+              'n8n',
+              'OpenAI',
+              'Claude',
+              'Apollo',
+              'Smartlead',
+              'Instantly',
+              'HubSpot',
+              'Zapier',
+              'Slack'
+            ].map((tool) => (
+              <div
+                key={tool}
+                className="group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-cyan-500/40 hover:bg-cyan-500/10 transition duration-300"
+              >
+                <div className="h-12 w-12 rounded-xl bg-gradient-to-r from-cyan-500/20 to-violet-500/20 mb-5" />
+                <h3 className="font-semibold text-lg">{tool}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" className="py-24 px-6 bg-white/[0.02] border-y border-white/5">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16 text-center">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">Skills</p>
+            <h2 className="text-4xl md:text-5xl font-black">Advanced GTM Automation Expertise</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                title: 'GTM Engineering',
+                skills: ['Outbound Systems', 'CRM Architecture', 'Lead Infrastructure']
+              },
+              {
+                title: 'AI Automation',
+                skills: ['AI Agents', 'Autonomous Workflows', 'AI Personalization']
+              },
+              {
+                title: 'Workflow Automation',
+                skills: ['Triggers', 'Webhook Systems', 'Orchestration']
+              },
+              {
+                title: 'Data Enrichment',
+                skills: ['Lead Scoring', 'Intent Signals', 'Waterfall Enrichment']
+              }
+            ].map((card) => (
+              <div
+                key={card.title}
+                className="bg-white/5 border border-white/10 rounded-3xl p-8 hover:border-cyan-500/40 transition backdrop-blur-xl"
+              >
+                <h3 className="text-2xl font-bold mb-6">{card.title}</h3>
+
+                <div className="space-y-4">
+                  {card.skills.map((skill) => (
+                    <div key={skill}>
+                      <div className="flex justify-between mb-2 text-sm text-gray-300">
+                        <span>{skill}</span>
+                        <span>95%</span>
+                      </div>
+                      <div className="h-2 rounded-full bg-white/10 overflow-hidden">
+                        <div className="h-full w-[95%] rounded-full bg-gradient-to-r from-cyan-400 to-violet-500" />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">Projects</p>
+            <h2 className="text-4xl md:text-5xl font-black">Featured Automation Systems</h2>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-8">
+            {[
+              {
+                title: 'AI SDR Agent Built in n8n',
+                desc: 'Automated outbound prospecting and personalized outreach using AI workflows.',
+                stack: 'n8n • OpenAI • Apollo • Smartlead'
+              },
+              {
+                title: 'Clay Lead Enrichment Workflow',
+                desc: 'Automated lead research, waterfall enrichment, and company intelligence.',
+                stack: 'Clay • Apollo • OpenAI • Clearbit'
+              },
+              {
+                title: 'Automated Cold Email Infrastructure',
+                desc: 'Scalable email infrastructure with inbox rotation and analytics.',
+                stack: 'Instantly • Smartlead • APIs'
+              },
+              {
+                title: 'Claude-Powered Research Engine',
+                desc: 'AI-powered company research and outbound personalization system.',
+                stack: 'Claude • APIs • AI Agents'
+              }
+            ].map((project) => (
+              <div
+                key={project.title}
+                className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-2xl p-8 hover:border-cyan-500/40 transition duration-300"
+              >
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition bg-gradient-to-r from-cyan-500/10 to-violet-500/10" />
+
+                <div className="relative">
+                  <div className="h-52 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-violet-500/20 border border-white/10 mb-8 flex items-center justify-center">
+                    <div className="grid grid-cols-3 gap-3 w-3/4">
+                      {Array.from({ length: 9 }).map((_, i) => (
+                        <div key={i} className="h-10 rounded-xl bg-white/10 border border-white/10" />
+                      ))}
+                    </div>
+                  </div>
+
+                  <h3 className="text-2xl font-bold mb-4">{project.title}</h3>
+                  <p className="text-gray-400 leading-7 mb-6">{project.desc}</p>
+
+                  <div className="inline-flex rounded-full bg-cyan-500/10 border border-cyan-500/20 px-4 py-2 text-sm text-cyan-300 mb-8">
+                    {project.stack}
+                  </div>
+
+                  <div className="flex flex-wrap gap-4">
+                    <button className="px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-violet-600 hover:scale-105 transition">
+                      Live Demo
+                    </button>
+
+                    <button className="px-5 py-3 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition">
+                      Workflow Breakdown
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="workflows" className="py-24 px-6 bg-white/[0.02] border-y border-white/5">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16 text-center">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">Workflow Systems</p>
+            <h2 className="text-4xl md:text-5xl font-black">Clay & n8n Automation Architecture</h2>
+          </div>
+
+          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-10 backdrop-blur-2xl overflow-hidden">
+            <div className="grid md:grid-cols-5 gap-8 items-center text-center">
+              {[
+                'Lead Source',
+                'Enrichment',
+                'AI Personalization',
+                'CRM Sync',
+                'Outbound Launch'
+              ].map((step, index) => (
+                <div key={step} className="relative">
+                  <div className="h-28 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-violet-500/20 border border-white/10 flex items-center justify-center font-semibold">
+                    {step}
+                  </div>
+
+                  {index !== 4 && (
+                    <div className="hidden md:block absolute top-1/2 -right-4 w-8 h-[2px] bg-gradient-to-r from-cyan-400 to-violet-500" />
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">Results</p>
+            <h2 className="text-4xl md:text-5xl font-black">Automation Metrics & Impact</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              ['250K+', 'Leads Enriched'],
+              ['12M+', 'Emails Sent'],
+              ['5000+', 'Hours Automated'],
+              ['90+', 'Workflows Built'],
+              ['40+', 'AI Agents Deployed'],
+              ['38%', 'Reply Rate Increase'],
+              ['$2M+', 'Revenue Influenced'],
+              ['70%', 'Manual Work Reduced']
+            ].map(([value, label]) => (
+              <div
+                key={label}
+                className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/5 to-white/[0.02] p-8 backdrop-blur-xl"
+              >
+                <h3 className="text-4xl font-black bg-gradient-to-r from-cyan-400 to-violet-500 text-transparent bg-clip-text mb-4">
+                  {value}
+                </h3>
+                <p className="text-gray-400">{label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-24 px-6 bg-white/[0.02] border-y border-white/5">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16 text-center">
+            <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">Testimonials</p>
+            <h2 className="text-4xl md:text-5xl font-black">Trusted By Startup Teams</h2>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-6">
+            {[
+              'Built an incredible outbound automation system that scaled our pipeline significantly.',
+              'Exceptional expertise in AI workflows, Clay enrichment, and GTM systems architecture.',
+              'One of the best automation engineers we worked with for RevOps and outbound scaling.'
+            ].map((quote, index) => (
+              <div
+                key={index}
+                className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl"
+              >
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="h-14 w-14 rounded-full bg-gradient-to-r from-cyan-500 to-violet-500" />
+                  <div>
+                    <h4 className="font-semibold">Startup Founder</h4>
+                    <p className="text-gray-400 text-sm">B2B SaaS Company</p>
+                  </div>
+                </div>
+
+                <p className="text-gray-300 leading-7">“{quote}”</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="py-24 px-6">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-cyan-400 uppercase tracking-[0.3em] text-sm mb-4">Contact</p>
+          <h2 className="text-4xl md:text-6xl font-black mb-8">
+            Let’s Build Your AI GTM Infrastructure
+          </h2>
+
+          <p className="text-gray-400 text-lg leading-8 mb-14">
+            Looking to automate outbound systems, enrichment pipelines, AI workflows, or RevOps processes? Let’s connect.
+          </p>
+
+          <div className="grid md:grid-cols-2 gap-6 mb-8 text-left">
+            <input
+              placeholder="Name"
+              className="bg-white/5 border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-cyan-500"
+            />
+            <input
+              placeholder="Email"
+              className="bg-white/5 border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-cyan-500"
+            />
+            <input
+              placeholder="Company"
+              className="bg-white/5 border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-cyan-500 md:col-span-2"
+            />
+            <textarea
+              placeholder="Project Requirement"
+              rows={5}
+              className="bg-white/5 border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-cyan-500 md:col-span-2"
+            />
+          </div>
+
+          <button className="px-10 py-5 rounded-2xl bg-gradient-to-r from-cyan-500 to-violet-600 font-semibold text-lg shadow-[0_0_40px_rgba(99,102,241,0.4)] hover:scale-105 transition">
+            Send Message
+          </button>
+        </div>
+      </section>
+
+      <footer className="border-t border-white/10 py-10 px-6 text-center text-gray-500">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+          <p>© 2026 AI GTM Engineer Portfolio</p>
+
+          <div className="flex gap-6">
+            <a href="#" className="hover:text-cyan-400 transition">LinkedIn</a>
+            <a href="#" className="hover:text-cyan-400 transition">GitHub</a>
+            <a href="#" className="hover:text-cyan-400 transition">Resume</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
